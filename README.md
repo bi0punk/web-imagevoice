@@ -77,7 +77,6 @@ web-imagevoice/
 │   └── index.html          # Interfaz web
 ├── tests/
 │   └── test_smoke.py
-├── out/                    # Archivos de salida (audio)
 ├── .env.example
 ├── .github/workflows/
 │   └── ci.yml
@@ -163,7 +162,7 @@ Abrir [http://localhost:5000](http://localhost:5000) en el navegador.
 
 ## Configuración
 
-Variables de entorno (ver `.env.example`):
+Variables de entorno (`.env.example` es solo una referencia: el código no carga `.env`, así que expórtalas en el shell antes de ejecutar):
 
 | Variable | Default | Descripción |
 |---|---|---|
